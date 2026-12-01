@@ -2,9 +2,26 @@
 
 ## Browser workbench
 
-[Open ControllerNotation](https://muk-labs.github.io/ControllerNotation/) to convert MIDI CC and an optional MusicXML layout into a Dorico guide score and native-line scripts. Files are processed in your browser. Start with **Try a changing-meter example**.
+[Open ControllerNotation](https://muk-labs.github.io/ControllerNotation/) to convert MIDI CC and an optional MusicXML layout into a Dorico guide score and native-line scripts, or a two-controller range graphic. Files are processed in your browser. Start with **Try a changing-meter example**.
 
 See [the web workflow and validation notes](docs/web-workbench.md) for setup, current limits, and local development.
+
+### Range notation
+
+Choose **Range notation**, then select a lower and upper CC stream, each with
+its own MIDI channel. Both use the same 0–127 vertical scale. The band can be
+an outline or solid fill; its meaning is supplied by your score's legend.
+Single-event streams can provide stationary boundaries. Crossed boundaries
+are reported with their beat and controller values instead of being swapped.
+
+Download the transparent SVG for the whole passage, or the range kit containing
+that SVG, separate SVGs at MusicXML system breaks, instructions and a JSON
+report. Set the graphic's width and height in millimeters before export.
+Insert and size the artwork manually in your score. Horizontal spacing is
+proportional to beats; MusicXML supplies system breaks, not the score's exact
+engraved spacing. Range mode does not generate native Dorico line scripts.
+
+### Native contour prototype
 
 Experimental MIDI CC notation for live-electronics performers, using native
 Dorico line segments attached to rhythmic positions on a one-line staff.

@@ -1,11 +1,56 @@
 # Browser workbench
 
 The static app in `web/` converts a Standard MIDI File into a guide MusicXML
-score and Dorico Lua scripts. It runs entirely in the browser. No Python,
+score and Dorico Lua scripts, or a two-controller range SVG. It runs entirely in the browser. No Python,
 account, server-side processing, analytics or externally hosted assets are used.
 GitHub Pages serves the application; selected MIDI and MusicXML files stay local.
 
-## Composer workflow
+## Range notation workflow
+
+1. Import MIDI containing the two boundaries. Optionally add MusicXML for the
+   same flow and destination layout to split the artwork at system breaks.
+2. Choose **Range notation** and select the **Lower boundary CC** and
+   **Upper boundary CC** streams. Channels are independent. Both boundaries
+   share a linear 0–127 scale; the score's legend defines what that range means.
+3. Choose **Outline** or **Filled**, the interpolation and sampling grid, and
+   the SVG width (20–1000 mm) and height (5–200 mm). Inspect the preview and any errors.
+4. Download the whole-passage SVG, or the ZIP containing that SVG, per-system
+   SVGs, `report.json` and insertion instructions. SVG artwork is black with
+   a transparent background and has no visible axes, labels or barlines.
+5. Insert the graphics manually in the destination score and adjust their
+   placement and horizontal size. Keep vertical sizing consistent across systems.
+
+Range timing remains in quarter-note beats. The default start is the first
+grid point at which both controllers have a known value; the default end is
+the last grid point reached by either stream. A stream holds its final value
+through the selected end, and a single event can define a stationary boundary.
+If both boundaries have no usable duration, the MusicXML or MIDI flow end is
+used when available; otherwise enter an explicit End beat. No initial value is
+invented before the first event of either stream.
+
+The rendered geometry includes all source events and exact system breaks as
+well as regular grid samples. Linear and smooth modes produce connected
+straight segments; smooth mode samples the existing bounded cubic model.
+Hold produces exact horizontal holds and vertical changes, including simultaneous
+updates to both controllers. A passage where the rendered lower boundary exceeds
+the upper is blocked with the beat and CC values. Equality is valid and produces
+a zero-width range. The limits are 20,000 source events across the pair and
+16,384 rendered vertices.
+
+The whole-passage width sets a uniform beat-to-distance scale. Per-system SVGs
+preserve that scale and the full 0–127 vertical scale, with small margins to
+avoid cropping the stroke. System fragments end on the value immediately before
+a step and begin on the value immediately after it. MusicXML provides a layout
+snapshot, **not exact engraved horizontal positions**; the SVG does not follow
+later score reflow or attach itself to notes. Range mode exports graphics only,
+without guide notes or Dorico Lua macros. The native contour and optional knob
+workflows below remain separate.
+
+**Try a range notation example** loads synthetic lower CC24 and upper CC25
+streams on different channels, paired with the changing-meter MusicXML layout.
+The 20-beat example splits into four systems at beats 5.5, 9 and 14.
+
+## Contour composer workflow
 
 1. Export MIDI for one Dorico flow containing CC automation.
 2. Optionally export MusicXML for the **same flow and destination layout**.
@@ -62,7 +107,7 @@ quarter-note times, using divisions, voice backups/forwards, chords and pickups.
 A new page also counts as a system break. Conflicting nonempty break maps or
 different part timelines are rejected rather than guessed.
 
-## Precision and limits
+## Native contour precision and limits
 
 - MIDI formats 0/1 with PPQN and 7-bit controller values. Format 2 and SMPTE are
   rejected. No combined 14-bit CC, NRPN or live MIDI decoding.
@@ -162,3 +207,11 @@ Validation performed for this first version:
 The browser-generated command sequence is checked against the established
 prototype; the new chunked web kit has not yet had a complete fresh Dorico
 draw-and-PDF-measurement pass. Keep that distinction when extending the claims.
+
+Range-mode tests cover independent controller channels and event times,
+stationary boundaries, missing initial values, off-grid and smoothed crossings,
+simultaneous hold changes, layout alignment, cropped system numbering,
+transparent SVG geometry and physical bounds, exact system-edge values,
+metadata escaping, ZIP contents and the synthetic changing-meter range demo.
+SVG insertion and alignment remain manual; these checks do not establish
+automatic placement in Dorico or another score editor.
