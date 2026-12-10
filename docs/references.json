@@ -1,0 +1,483 @@
+{
+  "updated": "2026-12-10",
+  "references": [
+    {
+      "id": "burtner-2003",
+      "citation": "Burtner, Matthew. 2003. ‘Composing for the (dis)Embodied Ensemble: Notational Systems in (dis)Appearances.’ Proceedings of NIME, 63–69.",
+      "title": "Composing for the (dis)Embodied Ensemble: Notational Systems in (dis)Appearances",
+      "authors": [
+        "Matthew Burtner"
+      ],
+      "year": 2003,
+      "venue": "Proceedings of the International Conference on New Interfaces for Musical Expression",
+      "pages": "63–69",
+      "doi": "10.5281/zenodo.1176492",
+      "url": "https://nime.org/proc/nime2003_burtner/",
+      "pdf": "https://nime.org/proceedings/2003/nime2003_063.pdf",
+      "annotation": "Explains notation for a trio of acoustic violin, electric violin and controller-driven physical modelling. The computer-violin part uses numbered controls on a staff whose vertical position corresponds to slider position. Initial settings and subsequent movements are shown selectively, while approximate positions leave the performer responsible for adjusting the sound by ear.",
+      "relevance": "A particularly direct precedent for fader notation: controller identity, initial state and continuous change are integrated with instrumental parts.",
+      "category": "controllers",
+      "type": "Conference paper",
+      "tags": []
+    },
+    {
+      "id": "tormey-2011",
+      "title": "Developing Music Notation for the Live Performance of Electronic Music",
+      "authors": [
+        "Alan Tormey"
+      ],
+      "year": 2011,
+      "venue": "Proceedings of the Concordia Live and Interactive Electroacoustic Colloquium (CLIEC)",
+      "type": "Conference paper",
+      "category": "controllers",
+      "url": "https://cliec2011.hexagram.ca/index.html",
+      "pdf": "https://cliec2011.hexagram.ca/Tormey_Gestural_Notation.pdf",
+      "annotation": "Proposes notation for three interface families: Wii-based virtual handbells, joysticks, and pen/tablet instruments. Distinguishes discrete triggers from continuous movement, and explores position, pressure, and orientation encodings. The proposals are exploratory, including a discussion of what printed and video scores can each communicate.",
+      "relevance": "A useful starting point for choosing between button events, controller trajectories, and multidimensional gestures.",
+      "tags": [
+        "Wii",
+        "joystick",
+        "tablet",
+        "continuous control",
+        "buttons",
+        "gesture"
+      ],
+      "citation": "Alan Tormey (2011). Developing Music Notation for the Live Performance of Electronic Music. Proceedings of the Concordia Live and Interactive Electroacoustic Colloquium (CLIEC)."
+    },
+    {
+      "id": "hewitt-2012",
+      "citation": "Hewitt, Scott, and Pierre Alexandre Tremblay. 2012. ‘Notational Approaches for Laptop Ensembles.’ Proceedings of the Symposium on Laptop Ensembles and Orchestras, Baton Rouge.",
+      "title": "Notational Approaches for Laptop Ensembles",
+      "authors": [
+        "Scott Hewitt",
+        "Pierre Alexandre Tremblay"
+      ],
+      "year": 2012,
+      "venue": "Proceedings of the Symposium on Laptop Ensembles and Orchestras",
+      "url": "https://ablelemon.co.uk/files/2012/04/hewitt-notation-paper.pdf",
+      "pdf": "https://ablelemon.co.uk/files/2012/04/hewitt-notation-paper.pdf",
+      "annotation": "Compares staff, graphic, video, graph, code and text scores through work with heterogeneous laptop ensembles. Tower Whisper and Feedback Slide provide concrete graph-score examples for MIDI faders. The discussion weighs parameter precision against readability, transfer between different setups and the musical contribution that remains with a human performer.",
+      "relevance": "Directly relevant to fader trajectories and to deciding whether a score should specify physical controls, musical results or flexible instructions.",
+      "category": "controllers",
+      "type": "Conference paper",
+      "tags": []
+    },
+    {
+      "id": "mays-2014",
+      "citation": "Mays, Tom, and Francis Faber. 2014. ‘A Notation System for the Karlax Controller.’ Proceedings of NIME, 553–556.",
+      "title": "A Notation System for the Karlax Controller",
+      "authors": [
+        "Tom Mays",
+        "Francis Faber"
+      ],
+      "year": 2014,
+      "venue": "Proceedings of the International Conference on New Interfaces for Musical Expression",
+      "pages": "553–556",
+      "doi": "10.5281/zenodo.1178869",
+      "url": "https://nime.org/proc/nime2014_tmays/",
+      "pdf": "https://nime.org/proceedings/2014/nime2014_509.pdf",
+      "annotation": "Presents a practical notation developed through chamber-music repertoire for Karlax and acoustic instruments. Separate signs encode keys, velocity-sensitive pistons, rotation, bends and spatial orientation. The authors connect notation to mapping decisions and performer limitations, advocating a balance between readable action instructions, tolerances in control values and adjustment through listening.",
+      "relevance": "A substantial model for combining discrete triggers and continuous gestures in an ensemble-readable controller part.",
+      "category": "controllers",
+      "type": "Conference paper",
+      "tags": []
+    },
+    {
+      "id": "laurenzi-2015",
+      "citation": "Laurenzi, Carlo, and Marco Stroppa. 2015. ‘The Notation of Dynamic Levels in the Performance of Electronic Music.’ Proceedings of TENOR, 170–179.",
+      "title": "The Notation of Dynamic Levels in the Performance of Electronic Music",
+      "authors": [
+        "Carlo Laurenzi",
+        "Marco Stroppa"
+      ],
+      "year": 2015,
+      "venue": "Proceedings of the First International Conference on Technologies for Music Notation and Representation",
+      "pages": "170–179",
+      "url": "https://www.tenor-conference.org/proceedings.html",
+      "pdf": "https://www.tenor-conference.org/proceedings/2015/27-Laurenzi-DynamicLevels.pdf",
+      "annotation": "Examines performance notation for electronic balance and sound diffusion through Stockhausen, Nono, Boulez and Stroppa. Distinguishes technical levels, perceived loudness and musical dynamics, then develops notation around a rehearsed reference level. Examples connect score indications with fader movements and spatial families while retaining the electronic performer's interpretive responsibility.",
+      "relevance": "Useful for mixing desks and live-electronics parts: a fader position needs a calibrated musical context to remain meaningful across venues.",
+      "category": "controllers",
+      "type": "Conference paper",
+      "tags": []
+    },
+    {
+      "id": "enstrom-2015",
+      "citation": "Enström, Warren, Josh Dennis, Brian Lynch, and Kevin Schlei. 2015. ‘Musical Notation for Multi-Touch Interfaces.’ Proceedings of NIME, 83–86.",
+      "title": "Musical Notation for Multi-Touch Interfaces",
+      "authors": [
+        "Warren Enström",
+        "Josh Dennis",
+        "Brian Lynch",
+        "Kevin Schlei"
+      ],
+      "year": 2015,
+      "venue": "Proceedings of the International Conference on New Interfaces for Musical Expression",
+      "pages": "83–86",
+      "doi": "10.5281/zenodo.1179056",
+      "url": "https://nime.org/proc/nime2015_kschlei/",
+      "pdf": "https://nime.org/proceedings/2015/nime2015_289.pdf",
+      "annotation": "Develops and tests a notation of physical contact on a surface, independent of the resulting sound. Symbols distinguish taps, held touches, drags, sequences, grouped movements and changing speed. A spatial canvas represents the interface, while a separate timeline establishes duration; participant trials examine how clearly the symbols communicate gestures.",
+      "relevance": "Useful for touchscreens, trackpads and other two-dimensional controllers where movement paths matter more than conventional pitch notation.",
+      "category": "controllers",
+      "type": "Conference paper",
+      "tags": []
+    },
+    {
+      "id": "huberth-2016",
+      "citation": "Huberth, Madeline, and Chryssie Nanou. 2016. ‘Notation for Motion Tracking Controllers: A Gametrak Case Study.’ Proceedings of NIME, 96–99.",
+      "title": "Notation for Motion Tracking Controllers: A Gametrak Case Study",
+      "authors": [
+        "Madeline Huberth",
+        "Chryssie Nanou"
+      ],
+      "year": 2016,
+      "venue": "Proceedings of the International Conference on New Interfaces for Musical Expression",
+      "pages": "96–99",
+      "doi": "10.5281/zenodo.1176034",
+      "url": "https://nime.org/proc/nime2016_huberth/",
+      "pdf": "https://nime.org/proceedings/2016/nime2016_paper0020.pdf",
+      "annotation": "Proposes a sound-independent score for Gametrak gestures, drawing on dance notation and laptop-orchestra practice. Paired views describe horizontal trajectory and height; line thickness indicates speed, and separate marks describe the footswitch. The system accommodates metrical or approximate timing and coordinated ensemble actions without prescribing the controller's mapping to sound.",
+      "relevance": "A direct model for notating three-dimensional hand trajectories, motion sensors and pedal events separately from synthesis parameters.",
+      "category": "controllers",
+      "type": "Conference paper",
+      "note": "Title and pages follow the printed paper (96–99). The NIME catalogue adds “3D” to the title and lists 96–105.",
+      "tags": []
+    },
+    {
+      "id": "frame-2023",
+      "citation": "Frame, Ciaran. 2023. ‘Notating Experiences: A New System for Visual Documentation in Instrument Design.’ Proceedings of TENOR, 22–27.",
+      "title": "Notating Experiences: A New System for Visual Documentation in Instrument Design",
+      "authors": [
+        "Ciaran Frame"
+      ],
+      "year": 2023,
+      "venue": "Proceedings of the Eighth International Conference on Technologies for Music Notation and Representation",
+      "pages": "22–27",
+      "url": "https://research.monash.edu/en/publications/notating-experiences-a-new-system-for-visualdocumentation-in-inst/",
+      "pdf": "https://researchmgt.monash.edu/ws/portalfiles/portal/692526948/689539608-oa.pdf",
+      "annotation": "Introduces retrospective notation for interactions with AirSticks, combining recorded movement, sound and video into visual traces. The aim is to document what happened during playing, rehearsal or mapping development. Unlike prescriptive controller scores, these representations support comparison and reflection on instrument use rather than instructing another performer to reproduce it.",
+      "relevance": "A useful counterpoint for distinguishing an action score from documentation or visual analysis of controller performance.",
+      "category": "controllers",
+      "type": "Conference paper",
+      "note": "Publication year follows the TENOR and Monash records (2023); the PDF copyright footer reads 2022. This is descriptive documentation, not a performable prescription.",
+      "tags": []
+    },
+    {
+      "id": "abraham-2025",
+      "citation": "Abraham, Rebecca. 2025. ‘Tiny Touch Instruments: Composing for Collaborative Mobile Performance.’ Proceedings of NIME, 364–368.",
+      "title": "Tiny Touch Instruments: Composing for Collaborative Mobile Performance",
+      "authors": [
+        "Rebecca Abraham"
+      ],
+      "year": 2025,
+      "venue": "Proceedings of the International Conference on New Interfaces for Musical Expression",
+      "pages": "364–368",
+      "doi": "10.5281/zenodo.15698888",
+      "url": "https://nime.org/proc/nime2025_50/",
+      "pdf": "https://nime.org/proceedings/2025/nime2025_50.pdf",
+      "annotation": "Studies two compositions for simple mobile instruments: Skating uses framed graphic notation and text, while Skipping uses an animated score. Interface colours identify instruments; lines, shapes and words direct tapping, swiping, holding and interactions between players. Performer feedback explores the balance between clear guidance, discovery, collaboration and limited control.",
+      "relevance": "A recent applied example of gesture notation designed around accessible touchscreen instruments and ensemble interaction.",
+      "category": "controllers",
+      "type": "Conference paper",
+      "tags": []
+    },
+    {
+      "id": "burns-2001",
+      "title": "Realizing Lucier and Stockhausen: Case studies in electroacoustic performance practice",
+      "authors": [
+        "Christopher Burns"
+      ],
+      "year": 2001,
+      "venue": "Proceedings of the International Computer Music Conference (ICMC)",
+      "pages": "40–43",
+      "type": "Conference paper",
+      "category": "actions",
+      "url": "https://christopherburnsmusic.com/publications",
+      "pdf": "https://christopherburnsmusic.com/writings/burns-icmc2001.pdf",
+      "annotation": "Describes new realisations of I am sitting in a room and Mikrophonie I. In the latter, Burns discusses precisely scored microphone movements and simultaneous control of filter bounds, volume, and panning, including the practical problem of keeping lower and upper filter limits in order.",
+      "relevance": "A particularly close precedent for two-controller range bands and for deciding which parameters a performer must control independently.",
+      "tags": [
+        "Stockhausen",
+        "Lucier",
+        "Mikrophonie",
+        "faders",
+        "filter",
+        "range",
+        "microphone"
+      ],
+      "note": "This entry cites the four-page 2001 conference paper. A related expanded journal article appeared in 2002 (doi:10.1076/jnmr.31.1.59.8104).",
+      "citation": "Christopher Burns (2001). Realizing Lucier and Stockhausen: Case studies in electroacoustic performance practice. Proceedings of the International Computer Music Conference (ICMC), 40–43."
+    },
+    {
+      "id": "kojs-2011",
+      "citation": "Kojs, Juraj. 2011. ‘Notating Action-Based Music.’ Leonardo Music Journal 21: 65–72.",
+      "title": "Notating Action-Based Music",
+      "authors": [
+        "Juraj Kojs"
+      ],
+      "year": 2011,
+      "venue": "Leonardo Music Journal",
+      "pages": "65–72",
+      "doi": "10.1162/LMJ_a_00063",
+      "url": "https://doi.org/10.1162/LMJ_a_00063",
+      "pdf": "https://kojs.net/Action_Music/Kojs-LMJ2011.pdf",
+      "annotation": "Explains notation that foregrounds physical actions: their location, direction, pressure, speed and duration. Historical examples connect tablature, graphics and text scores with contemporary works, including piano and electronics. Kojs distinguishes instructions for bodily movement from representations of the resulting sound and examines legends, temporal units, grids and body diagrams.",
+      "relevance": "A direct conceptual foundation for writing controller movements and gestures, including actions whose sonic consequences depend on a mapping.",
+      "category": "actions",
+      "type": "Journal article",
+      "volume": "21",
+      "tags": []
+    },
+    {
+      "id": "pestova-2018",
+      "citation": "Pestova, Xenia. 2018. ‘Approaches to notation in music for piano and live electronics: the performer’s perspective.’ In Live Electronic Music: Composition, Performance, Study, edited by Friedemann Sallis, Valentina Bertolani, Jan Burle and Laura Zattra, 131–159. Routledge.",
+      "title": "Approaches to notation in music for piano and live electronics: the performer’s perspective",
+      "authors": [
+        "Xenia Pestova"
+      ],
+      "year": 2018,
+      "venue": "Live Electronic Music: Composition, Performance, Study",
+      "pages": "131–159",
+      "url": "https://nottingham-repository.worktribe.com/output/895668/approaches-to-notation-in-music-for-piano-and-live-electronics-the-performers-perspective",
+      "pdf": "https://nottingham-repository.worktribe.com/OutputFile/895759",
+      "annotation": "Compares descriptive graphics, prescriptive tablature and hybrid scores from a pianist’s perspective. Particularly useful examples concern MIDI pedal cues, triggering electronic events, ring-modulation controls and sharing cue responsibilities with an electronics performer. The chapter evaluates whether the notation supports preparation, coordination and manageable reading during performance.",
+      "relevance": "One of the most directly practical sources for pedal actions, trigger notation and separate electronics parts.",
+      "category": "actions",
+      "type": "Book chapter",
+      "publisher": "Routledge",
+      "editors": [
+        "Friedemann Sallis",
+        "Valentina Bertolani",
+        "Jan Burle",
+        "Laura Zattra"
+      ],
+      "note": "Year follows the book’s 2018 imprint; the institutional manuscript record dates release to November 2017. Page range follows the publisher’s contents. Annotation checked against institutional manuscript excerpts.",
+      "tags": []
+    },
+    {
+      "id": "faia-2019",
+      "title": "Notating electronics",
+      "authors": [
+        "Carl Faia"
+      ],
+      "year": 2019,
+      "venue": "Musica/Tecnologia",
+      "volume": "13",
+      "number": "1",
+      "pages": "43–65",
+      "type": "Journal article",
+      "category": "actions",
+      "doi": "10.13128/music_tec-11162",
+      "url": "https://oajournals.fupress.net/index.php/mt/article/view/11162",
+      "pdf": "https://bura.brunel.ac.uk/bitstream/2438/23041/1/FullText.pdf",
+      "annotation": "Examines notation through collaborations with Jonathan Harvey, James Dillon, and others. The examples connect performer instructions with electronic treatments, cue numbers, routing, and spatialisation. Faia argues for a shared vocabulary between score and patch and for documenting the processes needed to transmit a work.",
+      "relevance": "Especially useful for coordinating controller instructions, electronic cues, and the technical legend accompanying a score.",
+      "tags": [
+        "cues",
+        "routing",
+        "patch",
+        "spatialisation",
+        "documentation",
+        "live electronics"
+      ],
+      "note": "Publisher record and indexed institutional manuscript excerpts checked. Repository PDF availability was intermittent at the time of compilation.",
+      "citation": "Carl Faia (2019). Notating electronics. Musica/Tecnologia, 13(1), 43–65."
+    },
+    {
+      "id": "hofmann-stojak-2026",
+      "citation": "Hofmann, Alex, and Sonja Stojak. 2026. ‘Information embedment in Live-Electronics: Scores, Setups and Performer knowledge.’ International Conference on Technologies for Music Notation and Representation (TENOR), Vienna, 64–71.",
+      "title": "Information embedment in Live-Electronics: Scores, Setups and Performer knowledge",
+      "authors": [
+        "Alex Hofmann",
+        "Sonja Stojak"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Technologies for Music Notation and Representation (TENOR), Vienna",
+      "doi": null,
+      "url": "https://iwk.mdw.ac.at/hofmann/peek-etudes/news/2026/05/28/AlexTenor/",
+      "pdf": "https://iwk.mdw.ac.at/hofmann/mypapers/2026_TENOR_Hofmann_Stojak_public.pdf",
+      "annotation": "Examines six live-electronic works and the distribution of performance information across scores, technical setups and performers’ knowledge. Examples include a live version of Chowning’s Stria assigning events to MIDI-controller faders, and a graphic score with action elements for the Grain Bau instrument. Four of the six works have written scores.",
+      "relevance": "An especially close match for controller notation: it shows what a fader score specifies and what remains stored in the instrument or learned through rehearsal.",
+      "category": "actions",
+      "type": "Conference paper",
+      "pages": "64–71",
+      "tags": []
+    },
+    {
+      "id": "jannelle-2026",
+      "citation": "Jannelle, Rémy, and Nicolas Bernier. 2026. ‘Towards a Notation of Sceno-electroacoustic Works.’ Proceedings of TENOR.",
+      "title": "Towards a Notation of Sceno-electroacoustic Works",
+      "authors": [
+        "Rémy Jannelle",
+        "Nicolas Bernier"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of the International Conference on Technologies for Music Notation and Representation",
+      "url": "https://www.tenor-conference.org/proceedings.html",
+      "pdf": "https://www.tenor-conference.org/proceedings/2026/11_TENOR26_Remy_Jannelle.pdf",
+      "annotation": "Analyses Sémiographie, in which movement, microphones, sensors, switches and manipulation of paper shape electronic sound. Its score combines text, symbols, spatial paths and successive stage states. Drawing on movement notation, it specifies structural destinations and actions while allowing performers to interpret the detailed gestures and durations between them.",
+      "relevance": "Extends controller notation to whole-body actions and stage objects that trigger or transform sound.",
+      "category": "actions",
+      "type": "Conference paper",
+      "tags": []
+    },
+    {
+      "id": "vickery-2014",
+      "citation": "Vickery, Lindsay. 2014. ‘The Limitations of Representing Sound and Notation on Screen.’ Organised Sound 19(3): 215–227.",
+      "title": "The Limitations of Representing Sound and Notation on Screen",
+      "authors": [
+        "Lindsay Vickery"
+      ],
+      "year": 2014,
+      "venue": "Organised Sound",
+      "pages": "215–227",
+      "doi": "10.1017/S135577181400020X",
+      "url": "https://doi.org/10.1017/S135577181400020X",
+      "pdf": null,
+      "annotation": "Examines the perceptual and practical limits of animated screen scores, drawing on sight-reading research. Continuous parameter changes, synchronisation with recordings or live processing and nonlinear organisation motivate the approach, while visual processing and reading time constrain its effectiveness. Efficient visual representation is treated as a performance requirement.",
+      "relevance": "Useful for deciding how much controller information a performer can read and execute within a moving display.",
+      "category": "screens",
+      "type": "Journal article",
+      "note": "Annotation based on the publisher or institutional abstract and bibliographic record; full text was not reviewed.",
+      "volume": "19",
+      "number": "3",
+      "tags": []
+    },
+    {
+      "id": "fischer-2015",
+      "citation": "Fischer, Christian M. 2015. ‘Worlds Collide: Utilizing animated notation in live electronic music.’ eContact! 17.3.",
+      "title": "Worlds Collide: Utilizing animated notation in live electronic music",
+      "authors": [
+        "Christian M. Fischer"
+      ],
+      "year": 2015,
+      "venue": "eContact!",
+      "doi": null,
+      "url": "https://econtact.ca/17_3/fischer_notation.html",
+      "pdf": null,
+      "annotation": "Proposes Motion Graphic Notation Guidelines for ensembles combining computer musicians, live electronics and acoustic instruments. The discussion addresses ambiguous visual-to-musical mappings, slowly changing parameters and the difficulty of simultaneously displaying multiple processes. Animated notation is treated as a shared performance language whose graphical meanings must be established clearly.",
+      "relevance": "Useful when designing a common visual language for controller actions and acoustic playing in the same piece.",
+      "category": "screens",
+      "type": "Journal article",
+      "volume": "17",
+      "number": "3",
+      "tags": []
+    },
+    {
+      "id": "hope-2017",
+      "citation": "Hope, Cat. 2017. ‘Electronic Scores for Music: The Possibilities of Animated Notation.’ Computer Music Journal 41(3): 21–35.",
+      "title": "Electronic Scores for Music: The Possibilities of Animated Notation",
+      "authors": [
+        "Cat Hope"
+      ],
+      "year": 2017,
+      "venue": "Computer Music Journal",
+      "pages": "21–35",
+      "doi": "10.1162/comj_a_00427",
+      "url": "https://doi.org/10.1162/comj_a_00427",
+      "pdf": null,
+      "annotation": "Surveys animated notation as an extension of graphic and real-time scores. Motion, colour, shape and synchronisation become compositional resources in programs, videos and performance applications. Hope considers their use in music involving electronics and indeterminate elements, where a dynamic display can communicate temporal relationships beyond a static page.",
+      "relevance": "Provides a broader design context for showing continuous control changes and coordinating electronic and acoustic performers.",
+      "category": "screens",
+      "type": "Journal article",
+      "note": "Annotation based on the publisher or institutional abstract and bibliographic record; full text was not reviewed.",
+      "volume": "41",
+      "number": "3",
+      "tags": []
+    },
+    {
+      "id": "patton-2007",
+      "citation": "Patton, Kevin. 2007. ‘Morphological notation for interactive electroacoustic music.’ Organised Sound 12(2): 123–128.",
+      "title": "Morphological notation for interactive electroacoustic music",
+      "authors": [
+        "Kevin Patton"
+      ],
+      "year": 2007,
+      "venue": "Organised Sound",
+      "pages": "123–128",
+      "doi": "10.1017/S1355771807001781",
+      "url": "https://doi.org/10.1017/S1355771807001781",
+      "pdf": null,
+      "annotation": "Presents a descriptive notation for the sonic possibilities of interactive electronics, using pictographic forms linked to spectromorphology and an additional dimension beyond time and pitch. The goal is to help instrumental performers understand how their playing relates to variable computer responses, particularly in improvised or aleatoric passages.",
+      "relevance": "A complementary sound-oriented approach for scores that need to communicate what controller actions may produce, rather than only the actions themselves.",
+      "category": "foundations",
+      "type": "Journal article",
+      "note": "Annotation based on the publisher or institutional abstract and bibliographic record; full text was not reviewed.",
+      "volume": "12",
+      "number": "2",
+      "tags": []
+    },
+    {
+      "id": "hron-2014",
+      "citation": "Hron, Terri. 2014. ‘Useful Scores: Multiple formats for electroacoustic performers to study, rehearse and perform.’ Organised Sound 19(3): 239–243.",
+      "title": "Useful Scores: Multiple formats for electroacoustic performers to study, rehearse and perform",
+      "authors": [
+        "Terri Hron"
+      ],
+      "year": 2014,
+      "venue": "Organised Sound",
+      "pages": "239–243",
+      "doi": "10.1017/S1355771814000223",
+      "url": "https://doi.org/10.1017/S1355771814000223",
+      "pdf": null,
+      "annotation": "Argues for different score formats at successive stages of learning, rehearsal and performance in mixed electroacoustic music. Based on experience as performer, commissioner and composer, Hron treats the score as part of the transmission of both compositional intention and performer contribution, rather than a single universally sufficient document.",
+      "relevance": "Supports providing a detailed controller/setup reference alongside a concise score for use during performance.",
+      "category": "foundations",
+      "type": "Journal article",
+      "note": "Annotation based on the publisher or institutional abstract and bibliographic record; full text was not reviewed.",
+      "volume": "19",
+      "number": "3",
+      "tags": []
+    },
+    {
+      "id": "battier-2015",
+      "title": "Describe, Transcribe, Notate: Prospects and problems facing electroacoustic music",
+      "authors": [
+        "Marc Battier"
+      ],
+      "year": 2015,
+      "venue": "Organised Sound",
+      "volume": "20",
+      "number": "1",
+      "pages": "60–67",
+      "type": "Journal article",
+      "category": "foundations",
+      "doi": "10.1017/S1355771814000430",
+      "url": "https://www.cambridge.org/core/journals/organised-sound/article/abs/describe-transcribe-notate-prospects-and-problems-facing-electroacoustic-music/75AA0B5DFA743D77D06F719EA1D5F3FE",
+      "annotation": "Frames electroacoustic notation as a problem of representing sounds and data, renewed by digital techniques, musicological study, and interactive performer–computer devices. A broad entry point for situating performance notation alongside transcription and analysis.",
+      "relevance": "Background reading for defining what a controller score should communicate; not a ready-made controller notation system.",
+      "tags": [
+        "overview",
+        "representation",
+        "transcription",
+        "electroacoustic"
+      ],
+      "note": "Publisher abstract and bibliographic record checked; full text may require institutional access.",
+      "citation": "Marc Battier (2015). Describe, Transcribe, Notate: Prospects and problems facing electroacoustic music. Organised Sound, 20(1), 60–67."
+    },
+    {
+      "id": "lecours-bernier-2026",
+      "citation": "Lecours, Pierre-Luc, and Nicolas Bernier. 2026 [issue dated 2025]. ‘Contemporary Notation Framework: Approaches, encoding and medium.’ Organised Sound 30(3): 234–241.",
+      "title": "Contemporary Notation Framework: Approaches, encoding and medium",
+      "authors": [
+        "Pierre-Luc Lecours",
+        "Nicolas Bernier"
+      ],
+      "year": 2026,
+      "venue": "Organised Sound",
+      "pages": "234–241",
+      "doi": "10.1017/S1355771825100721",
+      "url": "https://www.cambridge.org/core/journals/organised-sound/article/contemporary-notation-framework-approaches-encoding-and-medium/12D170C41420CB75AF93E36EC7DCAC7D",
+      "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/12D170C41420CB75AF93E36EC7DCAC7D/S1355771825100721a.pdf/div-class-title-contemporary-notation-framework-approaches-encoding-and-medium-div.pdf",
+      "annotation": "Organises contemporary notation by approach, encoding and transmission medium, drawing on a narrative review of more than 250 documents. Action-based, graphic, animated and interactive approaches are considered alongside prescriptive and descriptive indications. This helps distinguish what a score instructs from how it looks and where it is displayed.",
+      "relevance": "A recent terminology guide for keeping controller-action notation distinct from sound descriptions and screen presentation techniques.",
+      "category": "foundations",
+      "type": "Journal article",
+      "note": "First published online 24 February 2026; assigned to the December 2025 issue.",
+      "volume": "30",
+      "number": "3",
+      "tags": []
+    }
+  ]
+}

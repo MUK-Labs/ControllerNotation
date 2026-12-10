@@ -6,6 +6,14 @@
 
 See [the web workflow and validation notes](docs/web-workbench.md) for setup, current limits, and local development.
 
+### Scholarly references
+
+[Browse the annotated bibliography](https://muk-labs.github.io/ControllerNotation/references.html)
+for 22 scholarly sources on controller notation, performance actions, live electronics,
+and screen scores. Search by author or topic, follow publication/full-text links, or
+[download the BibTeX bibliography](https://muk-labs.github.io/ControllerNotation/references.bib).
+See [bibliography scope and maintenance](docs/references.md) for source selection and updates.
+
 ### Range notation
 
 Choose **Range notation**, then select a lower and upper CC stream, each with
